@@ -1,4 +1,4 @@
-# Solution Tecnica Euro Digitale
+# Solution Tecnica
 
 <!-- ISTRUZIONE: Compilare i metadati qui sotto prima di condividere il documento. Rimuovere i segnaposto _[da compilare]_ una volta valorizzati. -->
 **ID:** _[da compilare — ID Goto + codice fase se opportuno]_  
